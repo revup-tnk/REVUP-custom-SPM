@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "REVUP",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "REVUP",
@@ -18,7 +18,7 @@ let package = Package(
                 .target(name: "REVUP"),
                 .target(name: "REVUPLuckyEvent"),
                 .target(name: "REVUPMediaChartBoost"),
-                .target(name: "REVUPWithChartBoost"),
+                .target(name: "ChartboostSDK"),
                 .target(name: "REVUPMediaTnkPub"),
                 .target(name: "TnkPubSdk"),
                 .target(name: "REVUPMediaVungle"),
@@ -30,10 +30,10 @@ let package = Package(
                 .target(name: "BidMachine"),
                 .target(name: "OMSDK_Appodeal"),
                 .target(name: "REVUPMediaMaxAdapterBigo"),
-                .target(name: "REVUPMediaMaxAdapterBigoMediationAdapter"),
+                .target(name: "AppLovinMediationBigoAdsAdapter"),
                 .target(name: "BigoADS"),
                 .target(name: "REVUPMediaMaxAdapterChartBoost"),
-                .target(name: "REVUPMediaMaxAdapterChartboostMediationAdapter"),
+                .target(name: "AppLovinMediationChartboostAdapter"),
                 .target(name: "REVUPMediaMaxAdapterDTExchange"),
                 .target(name: "AppLovinMediationFyberAdapter"),
                 .target(name: "IASDKCore"),
@@ -44,7 +44,7 @@ let package = Package(
                 .target(name: "AppLovinMediationInMobiAdapter"),
                 .target(name: "InMobiSDK"),
                 .target(name: "REVUPMediaMaxAdapterIronSource"),
-                .target(name: "REVUPMediaMaxAdapterIronSourceMediationAdapter"),
+                .target(name: "AppLovinMediationIronSourceAdapter"),
                 .target(name: "IronSourceSDK"),
                 .target(name: "REVUPMediaMaxAdapterMobVista"),
                 .target(name: "AppLovinMediationMintegralAdapter"),
@@ -69,7 +69,7 @@ let package = Package(
                 .target(name: "OpenWrapSDK"),
                 .target(name: "OMSDK_Pubmatic"),
                 .target(name: "REVUPMediaMaxAdapterVungle"),
-                .target(name: "REVUPMediaMaxAdapterVungleMediationAdapter"),
+                .target(name: "AppLovinMediationVungleAdapter"),
             ],
             linkerSettings: [
                 .linkedFramework("Accelerate" ),
@@ -112,68 +112,68 @@ let package = Package(
         ),
         .binaryTarget(
             name: "REVUP",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.11/REVUP.zip",
-            checksum: "e46255d0a49d3cf030e4a55c73bc25dfedf6470d62a078f9de515b5ee4964ec6"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.3/REVUP.zip",
+            checksum: "ed1723036b0e4a6e4332e4bad376ba914e9e5850269e254b234158248bdbe614"
         ),
         .binaryTarget(
             name: "REVUPLuckyEvent",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.10/REVUPLuckyEvent.zip",
-            checksum: "a79c6b77ab8d7a282d5366854dfe574d9a387a2e4c5aa5f25809d1db35f508fc"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.3/REVUPLuckyEvent.zip",
+            checksum: "9f4bf11e5049677436dc9264b707b08e248e260453bd245f11b7fba8812400e4"
         ),
         .binaryTarget(
             name: "REVUPMediaChartBoost",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaChartBoost.zip",
-            checksum: "acc434326da0ec6f4b43120ca4f85f58b25b3fb68a894aa5197889059fe5c28b"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaChartBoost.zip",
+            checksum: "567a77b9808f87c70e886d2a363758c6ba017637c11eb879c12c7b89da2a9df3"
         ),
         .binaryTarget(
-            name: "REVUPWithChartBoost",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/ChartboostSDK.xcframework.zip",
-            checksum: "2c4e76dbfba4037119e368b0074880d18dba76c673f0c7e175e5b3d221ae3b6e"
+            name: "ChartboostSDK",
+            url: "https://chartboost.s3.amazonaws.com/sdk/9.14.2/Chartboost-iOS-9.14.2.zip",
+            checksum: "08e916571f1c6fba2128f50d6eb993ef0c20745a819ebd3533f7a6f3b5683501"
         ),
         .binaryTarget(
             name: "REVUPMediaTnkPub",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaTnkPub.xcframework.zip",
-            checksum: "4e39134effa24620cebf61895a42fa7112aeca94445e574234e4785fd7d55332"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.1/REVUPMediaTnkPub.xcframework.zip",
+            checksum: "ac8b25353b753792a4d5503625767faaa93a843f3ebe106894735969848da14c"
         ),
         .binaryTarget(
             name: "TnkPubSdk",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.0.0/TnkPubSdk.xcframework.zip",
-            checksum: "d96cccf26eff04f2b3df845124638f3facf7703b298abaac586a4ff636a5040c"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/TnkPubSdk.xcframework.zip",
+            checksum: "fc8aa84cbf8ad067abc354b619e4ed8a879098254029986c8c17744a5e39bc3b"
         ),
         .binaryTarget(
             name: "REVUPMediaVungle",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaVungle.zip",
-            checksum: "d07106c3d18dcba951f02e6d9cd89e5f92bb98a261fe6dbfd46625fe4bfb9c4c"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaVungle.zip",
+            checksum: "8d0325564c5de7f52c156abfbf2d77422123028d520002f71d0cadc72e665a87"
         ),
         .binaryTarget(
             name: "VungleAdsSDK",
-            url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.7.2.zip",
-            checksum: "992601fbf1bea916c14c898d6686800b53344f766ee45606fb91088d7a0eafa9"
+            url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.7.8.zip",
+            checksum: "ff57326bcf68f14d4077d0dfbce3c1abdec040646d86056b664a0d47352ec6aa"
         ),
         .binaryTarget(
             name: "REVUPMediaMax",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMax.zip",
-            checksum: "9624ebe60290a5fb7737e3bf95fe2359cc577a33e382a07916fcf7982dfa511a"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.1/REVUPMediaMax.zip",
+            checksum: "356ca82e190d4606977061b0b7a1d803f02ab571934260d95737401252ce33c5"
         ),
         .binaryTarget(
             name: "AppLovinSDK",
-            url: "https://artifacts.applovin.com/ios/com/applovin/applovin-sdk/AppLovinSDK-13.6.3.xcframework.zip",
-            checksum: "a65e11de25a923c4cddb5b19e852ed65b59060bfcb9b6fa065c1a8d3deabf4ae"
+            url: "https://artifacts.applovin.com/ios/com/applovin/applovin-sdk/AppLovinSDK-13.6.4.xcframework.zip",
+            checksum: "c00f052c4b15766a6a2734e2b3685234e6bd28dbc47fbe7cbc3edbf56f701d5c"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterBidMachine",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterBidMachine.zip",
-            checksum: "0ae03a9b3404add7b6eb41b9215660edd2e29be588970b6dea80ef98b1ffedd6"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterBidMachine.zip",
+            checksum: "299b4878d9fcc57e4fdc8958aeb6771185eaf43cc9e85802dcc1cb670c818c19"
         ),
         .binaryTarget(
             name: "AppLovinMediationBidMachineAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bidmachine-adapter/AppLovinMediationBidMachineAdapter-3.7.1.0.0.zip",
-            checksum: "feff3dc198dd1ab4a6b160c9b4405de61099052efe062b679b6c0d0e971fe072"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bidmachine-adapter/AppLovinMediationBidMachineAdapter-3.8.2.0.0.zip",
+            checksum: "ef8abd7025264d78a0a7fe6f9dc3f9a5cee36fdcb31986726ebe650c434e47b2"
         ),
         .binaryTarget(
             name: "BidMachine",
-            url: "https://bidmachine-ios.s3.amazonaws.com/BidMachine/3.7.1/package/BidMachine.xcframework.zip",
-            checksum: "a033bfaccb55467a1dda8012110534726dd59337f9203db47cfafe023d5b1271"
+            url: "https://bidmachine-ios.s3.amazonaws.com/BidMachine/3.8.2/package/BidMachine.xcframework.zip",
+            checksum: "d52a6776948b4da4250bf23045021d317efe1d8ccdc122c22438df8924e9a4e5"
         ),
         .binaryTarget(
             name: "OMSDK_Appodeal",
@@ -182,208 +182,208 @@ let package = Package(
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterBigo",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterBigo.zip",
-            checksum: "7c54b1e0b4c6cc404f00f7e164f437d52059141787009d38da8deed5bb262088"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterBigo.zip",
+            checksum: "4309e870981fd94d482e1bd2dce7e4e61a44a552a918b302f8d69445e8c31bdf"
         ),
         .binaryTarget(
-            name: "REVUPMediaMaxAdapterBigoMediationAdapter",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/AppLovinMediationBigoAdsAdapter.xcframework.zip",
-            checksum: "ed640fae4c7b04da121651e44b06081fdf58c821972b9af6e35d49ba9dc4f622"
+            name: "AppLovinMediationBigoAdsAdapter",
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bigoads-adapter/AppLovinMediationBigoAdsAdapter-6.1.0.1.zip",
+            checksum: "03d09d511cfcf0d614ef872cdb20a686e81f6be302f43a60425b0097b6e35157"
         ),
         .binaryTarget(
             name: "BigoADS",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/BigoADS.xcframework.zip",
-            checksum: "9f8da4ea976fa459388b5b5c2c81e2709de35c146ab963886e19e0bd8c3a11bc"
+            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_60100_104.zip",
+            checksum: "8b4074fa4b54940bafb279303120c60098b497271063e7bf23324166973625e8"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterChartBoost",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterChartBoost.zip",
-            checksum: "098ae2fc6ca3a3e1bf8402ac08951da9d5daf854c6da1f0a12f53199c3c2cebe"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterChartBoost.zip",
+            checksum: "c1230dc1cc2a1a70978370acff3169db492a0aa214858087fa77a72270f12b82"
         ),
         .binaryTarget(
-            name: "REVUPMediaMaxAdapterChartboostMediationAdapter",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/AppLovinMediationChartboostAdapter.xcframework.zip",
-            checksum: "7c6c0a63ecc185069922b7b681f59b5d514b2e789518082f384fc23151b7fa91"
+            name: "AppLovinMediationChartboostAdapter",
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/chartboost-adapter/AppLovinMediationChartboostAdapter-9.14.2.0.zip",
+            checksum: "c6ddc91154099bfec3b2f74fd947df573aa2f91d93dff7714940295ecd2ba87b"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterDTExchange",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.1/REVUPMediaMaxAdapterDTExchange.zip",
-            checksum: "a680b64d452fea7b4aeabbb05010dac9837d7c81cc7c842fb4fb933a547fbe2c"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterDTExchange.zip",
+            checksum: "7e83b8fe192d8f5bbfde808297cc8904eadb4a350d78d94daa0b9ce8edb7addc"
         ),
         .binaryTarget(
             name: "AppLovinMediationFyberAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/fyber-adapter/AppLovinMediationFyberAdapter-8.4.7.0.zip",
-            checksum: "eb779a6b34e8d19ebb5a1436a666332308cc559355c48063e6d202d0c850480b"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/fyber-adapter/AppLovinMediationFyberAdapter-8.5.0.0.zip",
+            checksum: "76c88698bd1cd18f90f3757425fca9a9e1b0d8e6714cfb33120bf074bd80580c"
         ),
         .binaryTarget(
             name: "IASDKCore",
-            url: "https://cdn2.inner-active.mobi/fmp-sdk/files/DTExchangeSDK-iOS-SPM-8.4.7.zip",
-            checksum: "aa435d0ed740ab025b5f5fe7e63fb6674ca71d1979cd95f6f7bd5b097c242ed0"
+            url: "https://cdn2.inner-active.mobi/fmp-sdk/files/DTExchangeSDK-iOS-SPM-8.5.0.zip",
+            checksum: "1af8fc210e815305b0caa9259e709349003ab8f95e95d1c62aa19e4ab1492553"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterFan",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterFan.zip",
-            checksum: "ebb36030b0e2aa413cb829f15c2b732c2966f1ec8b6f06f52ff61332de83839d"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterFan.zip",
+            checksum: "798f245f28bacea226d69bfa66fd6b960767d7b7662e9b3fdc12eb3c66af42b9"
         ),
         .binaryTarget(
             name: "AppLovinMediationFacebookAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/facebook-adapter/AppLovinMediationFacebookAdapter-6.21.1.0.zip",
-            checksum: "69069f3c153a9387a355a2e4e9ed322bcc4fcec7b0f5bc80fa9880e9c69c1ccb"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/facebook-adapter/AppLovinMediationFacebookAdapter-6.22.0.4.zip",
+            checksum: "3ca79106c4a585cfae0dfdac895aab4e3509dfbe1cb8870fb77afa8435c59430"
         ),
         .binaryTarget(
             name: "FBAudienceNetwork",
-            url: "https://developers.facebook.com/resources/FBAudienceNetwork-6.21.1-SPM.zip",
-            checksum: "c8b3fa80b51d5511a0fe41039b924cc7eba7cbf47ca5cff67e89706034ce0316"
+            url: "https://developers.facebook.com/resources/FBAudienceNetwork-6.22.0-SPM.zip",
+            checksum: "4d84bf1e404a83852a93af2ae73e22e45bb2b11e0a9a445c3b461173a5d6aec3"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterInMobi",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterInMobi.zip",
-            checksum: "f89a22d937c7f3d692fefdb67d6a448b989b09dce5c508db0edd082b6f2e5a82"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterInMobi.zip",
+            checksum: "43f0d0f31cecc94a790c0a26b68f93f0da392757a69ba6f714ece42c74bee1cd"
         ),
         .binaryTarget(
             name: "AppLovinMediationInMobiAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/inmobi-adapter/AppLovinMediationInMobiAdapter-11.3.0.1.zip",
-            checksum: "b460199258dd68d023e4d1bfb7e35bff904ea0690a741cfbe8a6df1d8405a247"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/inmobi-adapter/AppLovinMediationInMobiAdapter-11.5.0.0.zip",
+            checksum: "a28a3b9f3edafe2bc37fe2c7d7a534560175cba7524fb5de8c4c540370ea8a7c"
         ),
         .binaryTarget(
             name: "InMobiSDK",
-            url: "https://dl.inmobi.com/inmobi-sdk/IM/InMobi-Ads-SDK-SPM-11.3.0.zip",
-            checksum: "82ee34f70fa91f61329dfa4702d45cdcb674a1d8f175549f0eb4bc9015bad416"
+            url: "https://dl.inmobi.com/inmobi-sdk/IM/InMobi-Ads-SDK-SPM-11.5.0.zip",
+            checksum: "52c37fc8b2de8a111b8f48f8c7b1f0dc76f94a3694f2d4f12b2b0d37eba792de"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterIronSource",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterIronSource.zip",
-            checksum: "742347a867c43500986990bae354f8fbc73d4d710b0e13414e2e6b0c211d5ee6"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterIronSource.zip",
+            checksum: "e7ae0a87d774418c35dbac8b152dc9f42b79563cf82a51730552113d6b49c065"
         ),
         .binaryTarget(
-            name: "REVUPMediaMaxAdapterIronSourceMediationAdapter",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/AppLovinMediationIronSourceAdapter.xcframework.zip",
-            checksum: "00143662889262fdb4ee269c549c0032b542f2565b25efb44e6843086456477d"
+            name: "AppLovinMediationIronSourceAdapter",
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/ironsource-adapter/AppLovinMediationIronSourceAdapter-9.6.1.0.0.zip",
+            checksum: "c48482e0e1f86dd0f16b43082cb376a06f411c3eb47fb67b162af343d65f4f9d"
         ),
         .binaryTarget(
             name: "IronSourceSDK",
-            url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-sdk/master/9.4.0/IronSource9.4.0.zip",
-            checksum: "6b6915e09e4738bf2badc03ba2b91a622fba4624dc2c084cd9b330c58def9133"
+            url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-sdk/master/9.6.1/IronSource9.6.1.zip",
+            checksum: "0b0c2533735856404e264812174ce0b520ef6ff7775f89420bf6cadb16b34e95"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterMobVista",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterMobVista.zip",
-            checksum: "afce585cbfbc85b15c20c85e8c3bdf9a6b868933ce199cf7c8c9b23d4574afdf"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterMobVista.zip",
+            checksum: "cb2879c78145b1400bb7877516a1522c28838d863882e20bacd78c16f63feade"
         ),
         .binaryTarget(
             name: "AppLovinMediationMintegralAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/mintegral-adapter/AppLovinMediationMintegralAdapter-8.1.5.0.0.zip",
-            checksum: "4b959deef680d4162ccd0653ed669fa7a6e0c7f5a27e52f6fd57be6bc3c757d7"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/mintegral-adapter/AppLovinMediationMintegralAdapter-8.1.7.0.1.zip",
+            checksum: "22dc0102333626606450b56a0c4baa7da041a5d8f2dfc387fa1d47b3b31e4233"
         ),
         .binaryTarget(
             name: "MTGSDK",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDK.xcframework.zip",
-            checksum: "202de3c15b9968fbefd0074b66ce065797ed7d8541b60cd9e31f49dfcd16988a"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDK.xcframework.zip",
+            checksum: "9fa1bf4e9a603977242daa73c8be266aa248c47f329da8752cbb61af0804e1fc"
         ),
         .binaryTarget(
             name: "MTGSDKBanner",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDKBanner.xcframework.zip",
-            checksum: "1ce3deceb6d10f1c9bbd7084e4619d6dbc6c96d26285f637074dae601039ca70"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDKBanner.xcframework.zip",
+            checksum: "48f81cf14712fd6a325f7bd9baff5bbc4d04e59f98883924da67bd91746f4a5d"
         ),
         .binaryTarget(
             name: "MTGSDKBidding",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDKBidding.xcframework.zip",
-            checksum: "5ae64415e3fdb1dabafac62a2f2f71e00fe8701cca7c6198e8119f5f6fa6ef65"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDKBidding.xcframework.zip",
+            checksum: "c69e284f9a10c5796b617ab6917b0415fe7cf8116308b12664050a4ce8980f25"
         ),
         .binaryTarget(
             name: "MTGSDKNewInterstitial",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDKNewInterstitial.xcframework.zip",
-            checksum: "bfa60fb9a24e889f39afe1be8491aea5ef01a6a616f784da0492c0e0593b5fb3"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDKNewInterstitial.xcframework.zip",
+            checksum: "3090f767e4b4ff109507337272fb2c26806535516aafcc3558be0033dd624593"
         ),
         .binaryTarget(
             name: "MTGSDKInterstitialVideo",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDKInterstitialVideo.xcframework.zip",
-            checksum: "c6e97612cdf3160df4e9efa49eb16f37357dc600e007316113da792f13806685"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDKInterstitialVideo.xcframework.zip",
+            checksum: "bcf1ece25cfef7e83c51cbc474637d1a7c2f47ac5bd453e869b87740d1aad459"
         ),
         .binaryTarget(
             name: "MTGSDKReward",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDKReward.xcframework.zip",
-            checksum: "dcf8377eebb918ac0601c0f311482fa36179f54d71cfe65bb4e37691e377ae52"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDKReward.xcframework.zip",
+            checksum: "941b91c60e1cc5dffc366708c3e867da455d9b693bc003b694ca7c29083a0e9f"
         ),
         .binaryTarget(
             name: "MTGSDKSplash",
-            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.5/MTGSDKSplash.xcframework.zip",
-            checksum: "c6b3b4eca66746eda886f3a7cb239d382cce6ca54a9aa18cd6b5a75cae1bf286"
+            url:"https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package/releases/download/8.1.7/MTGSDKSplash.xcframework.zip",
+            checksum: "cc6e07da0171e8a360b2e9383d3f23851793415d8112bf9032c130ee8252b013"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterMoloco",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterMoloco.zip",
-            checksum: "bb35e6d7e66e9499ccc00576332afc0299d1d5e5fa1f78f7cda0bf1d699d672b"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterMoloco.zip",
+            checksum: "53defccf34b61b56cc6bb13c596d6df711bd8ca098e42a8293012f1543bd2439"
         ),
         .binaryTarget(
             name: "AppLovinMediationMolocoAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/moloco-adapter/AppLovinMediationMolocoAdapter-4.8.1.0.zip",
-            checksum: "8081560592cf75cf24acb168aafa288433b2f5c84dc63adee5fb0c7059e025a7"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/moloco-adapter/AppLovinMediationMolocoAdapter-4.11.1.0.zip",
+            checksum: "5a0ad2547d0e9f1d6a51ac95aed71c1ce6dc02da84bc13b478577bc82eddfadc"
         ),
         .binaryTarget(
             name: "MolocoSDK",
-            url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoSDK-4.8.1.zip",
-            checksum: "aaa1eb4cc09e42f14745b81cc9b384632bf204d5bc14895a8d6a5f2a6de9c0c2"
+            url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoSDK-4.11.1.zip",
+            checksum: "784b8c7654e7133310f5134cf92c038e3a8ddd546947f31d351fd23fe2312987"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterOgury",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterOgury.zip",
-            checksum: "032b2d061fc29e37c7c231a054ec7cebcc2e93ce34bfd2a2baaf9ffa8c9f4202"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterOgury.zip",
+            checksum: "30e08b01d13efde284ea9f2884703122160aaba4e7f3fa0a838ecc5a2377a6d8"
         ),
         .binaryTarget(
             name: "AppLovinMediationOguryPresageAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/ogurypresage-adapter/AppLovinMediationOguryPresageAdapter-5.2.3.0.zip",
-            checksum: "c56c5aaa2ff0f15724aa5aa199ecb9d3f52bcaf1cb14f7276cb5747616a7b517"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/ogurypresage-adapter/AppLovinMediationOguryPresageAdapter-5.3.1.0.zip",
+            checksum: "1a3423e333de432fe0be11ef862b3431b62a206506cf74476f001633685591d9"
         ),
         .binaryTarget(
             name: "OguryWrapper",
-            url: "https://binaries.ogury.co/release/ios/5.2.3/OgurySdk-5.2.3.zip",
-            checksum: "f9411c03065b9aa6fc03ac6ecef0e1c4be39e9bcada492c8be4bde569011b39a"
+            url: "https://binaries.ogury.co/release/ios/5.3.1/OgurySdk-5.3.1.zip",
+            checksum: "54b98f723e578975c45d780ce7298355280bb6e6c0018121d1d335a2950828f6"
         ),
         .binaryTarget(
             name: "OguryAds",
-            url: "https://binaries.ogury.co/release/ads-ios/4.2.2/OguryAds-4.2.2.zip",
-            checksum: "c55c4cfddc0230230d3bba39e65c13bae1997b762991cdb09e514c06d8050d92"
+            url: "https://binaries.ogury.co/release/ads-ios/4.3.1/OguryAds-4.3.1.zip",
+            checksum: "2d4430b2dae5eba4c7f7c8f970970adfa94a9a9eb800dd45a9c0fde84cb52d0a"
         ),
         .binaryTarget(
             name: "OguryCore",
-            url: "https://binaries.ogury.co/release/core-ios/2.2.1/OguryCore-2.2.1.zip",
-            checksum: "c611cfe91a59e3d4c35d2851ec39907985635af4bcbfd6ccbb70b9821c518a42"
+            url: "https://binaries.ogury.co/release/core-ios/2.3.1/OguryCore-2.3.1.zip",
+            checksum: "e19759437ed847e5f0a09b5ec70422e5d274641e47677162834f193f09a4e00c"
         ),
         .binaryTarget(
             name: "OMSDK",
-            url: "https://binaries.ogury.co/release/omsdk-ios/1.5.7/OMSDK_Ogury-1.5.7.zip",
-            checksum: "7adb6caa6359e5cf3efe5cd929628f4e67463179105e7e878db13761e40c7307"
+            url: "https://binaries.ogury.co/release/omsdk-ios/1.6.10/OMSDK_Ogury-1.6.10.zip",
+            checksum: "71f5ec13afbddda2bd2d20686b21b5753d57623bd83a27b26369b18e7f8c067a"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterPubMatic",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterPubMatic.zip",
-            checksum: "59ba29938442ec371ac817faa8a129352cab2efab9edfb7001a7bb558961019b"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterPubMatic.zip",
+            checksum: "61018cb1d48f48ccccf286e0c426be5aa1e76fa81cd93f65d025ebb189d7a171"
         ),
         .binaryTarget(
             name: "AppLovinMediationPubMaticAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/pubmatic-adapter/AppLovinMediationPubMaticAdapter-5.1.1.0.zip",
-            checksum: "c722f785f79eee5c133fc14785865e274a549cb8dad90e8b3df474e650b8a07b"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/pubmatic-adapter/AppLovinMediationPubMaticAdapter-5.4.1.0.zip",
+            checksum: "55038ac817c1585bfff48e98a368101f6d1c4b591c6236c0d1feebe9be125e82"
         ),
         .binaryTarget(
             name: "OpenWrapSDK",
-            url: "https://repo.pubmatic.com/artifactory/public-repos/ios/swift-pkg-manager/openwrapsdk/5.1.1/openwrapsdk-5.1.1.zip",
-            checksum: "e525cd238e21673aaefbc137784ae4a4293d2139c759bbb7da44480ce63d6676"
+            url: "https://repo.pubmatic.com/artifactory/public-repos/ios/swift-pkg-manager/openwrapsdk/5.4.1/openwrapsdk-5.4.1.zip",
+            checksum: "1194dda77900156359785a277792b9cbf2e8d4de31c40ff46150089eb23bd681"
         ),
         .binaryTarget(
             name: "OMSDK_Pubmatic",
-            url: "https://repo.pubmatic.com/artifactory/public-repos/ios/swift-pkg-manager/omsdk-pubmatic/1.6.3/omsdk-pubmatic-1.6.3.zip",
-            checksum: "4c80753222f11d508726ccf577cc891da66fbd8974ef970977dd6fcffc6c7022"
+            url: "https://repo.pubmatic.com/artifactory/public-repos-gradle/ios/swift-pkg-manager/omsdk-pubmatic/1.6.3/omsdk-pubmatic-1.6.3.zip",
+            checksum: "2775b92d00d3ab58a10f805d3226fadb41ab5af1462e69dd16196a863a370bd8"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterVungle",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterVungle.zip",
-            checksum: "7ac2d5dd45384520c1925ea765dc3e8fa1b960be3d5e119cac5ad61941db3d4f"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.0/REVUPMediaMaxAdapterVungle.zip",
+            checksum: "036eaff39701445404a1a4a72e5b2d25b605f0821eb5a494479a14ad0c0fdf07"
         ),
         .binaryTarget(
-            name: "REVUPMediaMaxAdapterVungleMediationAdapter",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/AppLovinMediationVungleAdapter.xcframework.zip",
-            checksum: "913825ce4316d442aeaf4f81d98f5dfe5558032e5c8edea7b08e375452eeeb0d"
+            name: "AppLovinMediationVungleAdapter",
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/vungle-adapter/AppLovinMediationVungleAdapter-7.7.8.0.zip",
+            checksum: "43c3c2e9eebc23bcecaa2330df63d238935876ef2824742ba974933246a9672e"
         ),
     ]
 )
